@@ -43,8 +43,8 @@ export default function Contact() {
         </AnimatedContent>
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-12">
-          <FadeContent blur={true} duration={800} threshold={0.2}>
-            <div className="h-[300px] overflow-hidden rounded-2xl border border-[#4A3828]/50 shadow-[0_8px_40px_rgba(0,0,0,0.3)] sm:h-[420px]">
+          <FadeContent blur={true} duration={800} threshold={0.2} className="pointer-events-none">
+            <div className="pointer-events-none h-[300px] overflow-hidden rounded-2xl border border-[#4A3828]/50 shadow-[0_8px_40px_rgba(0,0,0,0.3)] sm:h-[420px]">
               <iframe
                 src={mapsEmbedUrl}
                 width="100%"
